@@ -10,4 +10,4 @@ description: Cross-check manuscript abstract and conclusion claims against raw t
 3. Flag any rounding drift, cherry-picked baseline, or unsupported causal wording.
 
 ---
-*Reference & setup guide: [Free Gemini Skills](https://www.freegeminiskills.top/category/multimodal-video)*
+*Reference & setup guide: [Free Gemini Skills](https://www.freegeminiskills.top/tool/gemini-research-figure-studio)*

@@ -10,4 +10,4 @@ description: Critique scientific plots for label clipping, unreadable legends, c
 3. Recommend concrete Matplotlib/ggplot fixes and verify DPI via `scripts/figure_spec_check.py`.
 
 ---
-*Reference & setup guide: [Free Gemini Skills](https://www.freegeminiskills.top/category/multimodal-video)*
+*Reference & setup guide: [Free Gemini Skills](https://www.freegeminiskills.top/tool/gemini-research-figure-studio)*

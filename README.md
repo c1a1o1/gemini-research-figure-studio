@@ -23,7 +23,7 @@ python3 scripts/figure_spec_check.py figure.png --min-dpi 300
 
 ## Live Setup Guide, Interactive Tools & More
 
-- **Setup Guide & Overview**: [Free Gemini Skills — gemini-research-figure-studio](https://www.freegeminiskills.top/category/multimodal-video)
+- **Setup Guide & Overview**: [Free Gemini Skills — gemini-research-figure-studio](https://www.freegeminiskills.top/tool/gemini-research-figure-studio)
 - **Browse Category**: [Multimodal & Video on Free Gemini Skills](https://www.freegeminiskills.top/category/multimodal-video)
 - **Free Interactive Tools**: [Token Calculator, Config Generator & Quota Reset Estimator](https://www.freegeminiskills.top/tools)
 - **Guides & Playbooks**: [Practical setup guides on Free Gemini Skills](https://www.freegeminiskills.top/guides)

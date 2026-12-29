@@ -10,4 +10,4 @@ description: Convert CSV or Markdown experiment tables into clean LaTeX booktabs
 3. Include units and `± std` inside captions or column headers clearly.
 
 ---
-*Reference & setup guide: [Free Gemini Skills](https://www.freegeminiskills.top/category/multimodal-video)*
+*Reference & setup guide: [Free Gemini Skills](https://www.freegeminiskills.top/tool/gemini-table-to-latex-booktabs-skill)*
