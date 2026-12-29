@@ -1,0 +1,6 @@
+{
+  "name": "gemini-research-figure-studio",
+  "version": "1.0.0",
+  "description": "Publication-grade Okabe-Ito palettes, zero-dependency PNG/SVG DPI checker, and multimodal research figure skills for Gemini CLI.",
+  "contextFileName": "README.md"
+}

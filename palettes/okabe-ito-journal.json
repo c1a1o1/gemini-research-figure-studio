@@ -1,0 +1,30 @@
+{
+  "palette_name": "Okabe-Ito Colorblind-Safe",
+  "colors": {
+    "orange": "#E69F00",
+    "sky_blue": "#56B4E9",
+    "bluish_green": "#009E73",
+    "yellow": "#F0E442",
+    "blue": "#0072B2",
+    "vermilion": "#D55E00",
+    "reddish_purple": "#CC79A7",
+    "black": "#000000"
+  },
+  "journal_specs": {
+    "nature": {
+      "single_col_mm": 89,
+      "double_col_mm": 183,
+      "min_dpi": 300
+    },
+    "science": {
+      "single_col_mm": 57,
+      "double_col_mm": 121,
+      "min_dpi": 300
+    },
+    "ieee": {
+      "single_col_mm": 88.9,
+      "double_col_mm": 182,
+      "min_dpi": 300
+    }
+  }
+}
